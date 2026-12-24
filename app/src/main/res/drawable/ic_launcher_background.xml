@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep #0E1117 backdrop -->
+    <path
+        android:fillColor="#0E1117"
+        android:pathData="M 0,0 H 108 V 108 H 0 Z" />
+    <!-- Subtle elevated halo behind the cube -->
+    <path
+        android:fillColor="#161E2B"
+        android:pathData="M 54,18 A 36,36 0 1,0 54,90 A 36,36 0 1,0 54,18 Z" />
+    <path
+        android:fillColor="#1E2B3E"
+        android:fillAlpha="0.55"
+        android:pathData="M 54,24 A 30,30 0 1,0 54,84 A 30,30 0 1,0 54,24 Z" />
+</vector>

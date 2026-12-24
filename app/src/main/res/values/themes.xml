@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cube_bg">#FF0E1117</color>
+
+    <style name="Theme.CubeSolver" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cube_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

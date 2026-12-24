@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude regenerable solver pruning tables from backup -->
+    <exclude domain="file" path="min2phase_tables_v1.bin" />
+    <exclude domain="file" path="min2phase_tables_v1.bin.tmp" />
+</full-backup-content>
