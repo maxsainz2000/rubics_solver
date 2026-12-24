@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "com.offlinecube.solver.feature.solve"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         minSdk = 26

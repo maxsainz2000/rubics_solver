@@ -25,7 +25,15 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+            // Signed with debug keystore so sideloadable release APKs install directly on devices
+            // without requiring a separate Play Store upload key.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
